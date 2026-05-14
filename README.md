@@ -73,7 +73,7 @@ Tablas principales:
 ## 1. Clonar repositorio
 
 ```bash
-git clone https://github.com/TU_USUARIO/nomina-api.git
+git clone https://github.com/SanCR-0/nomina-api.git
 ```
 
 ---
@@ -326,7 +326,10 @@ El proyecto actualmente utiliza SQLite para pruebas locales.
 La arquitectura fue diseñada para ser compatible con PostgreSQL utilizando Sequelize como ORM.
 
 Para evitar errores de base de datos es importante eliminarla antes de volver a ejecutar
+```
   rm database.sqlite
+  nmp run dev
+```
 
 ---
 
